@@ -1,5 +1,7 @@
 # agente-clima-js
 
+Aula em vídeo: [Agente de IA de clima em JavaScript puro com Node e Gemini](https://youtu.be/X_fM46WQQUU)
+
 Agente de IA do zero em JavaScript puro (ES Modules, sem framework) com interface de conversa local em `http://localhost:3000`.
 
 ## O que o projeto faz
