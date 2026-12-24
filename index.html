@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agente de Clima</title>
+    <link rel="stylesheet" href="/estilo.css">
+  </head>
+  <body>
+    <main class="janela">
+      <header class="topo">
+        <h1>Agente de Clima</h1>
+        <p>Gemini + Open-Meteo em JS puro, sem framework</p>
+      </header>
+
+      <section id="mensagens" class="mensagens" aria-live="polite">
+        <article class="balao agente inicial">
+          <p>
+            Pergunte o clima de qualquer cidade. Quando precisar de dados
+            reais, eu consulto a Open-Meteo.
+          </p>
+        </article>
+      </section>
+
+      <form id="formulario" class="formulario">
+        <input
+          id="pergunta"
+          type="text"
+          placeholder="Ex.: Preciso de guarda-chuva em São Paulo hoje?"
+          autocomplete="off"
+          required
+        >
+        <button id="enviar" type="submit">Enviar</button>
+      </form>
+    </main>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

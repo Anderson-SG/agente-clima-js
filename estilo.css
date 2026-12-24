@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 24px 16px;
+  font: 18px/1.5 system-ui, -apple-system, sans-serif;
+  color: #141b2d;
+  background: #eef2f7;
+  display: flex;
+  justify-content: center;
+}
+
+.janela {
+  width: 100%;
+  max-width: 720px;
+  background: #ffffff;
+  border: 1px solid #d5dde8;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(20, 27, 45, 0.08);
+}
+
+.topo {
+  padding: 20px 24px;
+  background: #141b2d;
+  color: #f8fafc;
+}
+.topo h1 { margin: 0 0 4px; font-size: 24px; }
+.topo p { margin: 0; font-size: 15px; color: #cbd5e1; }
+
+.mensagens {
+  flex: 1;
+  min-height: 360px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+.balao {
+  max-width: 85%;
+  padding: 14px 18px;
+  border-radius: 14px;
+}
+.balao p { margin: 0; white-space: pre-wrap; }
+.balao.inicial p { white-space: normal; }
+.balao.usuario {
+  align-self: flex-end;
+  background: #1d4ed8;
+  color: #ffffff;
+}
+.balao.agente {
+  align-self: flex-start;
+  background: #f1f5f9;
+}
+.balao.aguardando { color: #475569; font-style: italic; }
+
+.selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.selo {
+  font: 13px/1.4 ui-monospace, monospace;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1e3a8a;
+  border: 1px solid #bfdbfe;
+}
+.selo.erro {
+  background: #fee2e2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.formulario {
+  display: flex;
+  gap: 10px;
+  padding: 16px 20px;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+.formulario input,
+.formulario button {
+  font-size: 17px;
+  padding: 12px 16px;
+  border-radius: 10px;
+}
+.formulario input {
+  flex: 1;
+  border: 1px solid #cbd5e1;
+  color: #141b2d;
+  background: #ffffff;
+}
+.formulario button {
+  border: 0;
+  font-weight: 600;
+  background: #1d4ed8;
+  color: #ffffff;
+  cursor: pointer;
+}
+.formulario button:disabled { opacity: 0.6; cursor: wait; }
