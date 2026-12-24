@@ -1,5 +1,8 @@
 {
   "name": "agente-clima-js",
   "version": "1.0.0",
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "3.12.0"
+  }
 }
