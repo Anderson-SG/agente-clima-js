@@ -18,7 +18,10 @@ export async function buscarClima(cidade) {
     language: "pt",
   });
   const dadosGeo = await buscarJson(`${URL_GEO}?${paramsGeo}`);
-  const local = dadosGeo.results[0];
+  const local = dadosGeo.results?.[0];
+  if (!local) {
+    throw new Error(`Cidade não encontrada: ${cidade}`);
+  }
 
   const paramsClima = new URLSearchParams({
     latitude: String(local.latitude),
